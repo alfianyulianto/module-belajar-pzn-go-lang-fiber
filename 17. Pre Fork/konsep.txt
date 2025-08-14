@@ -1,0 +1,9 @@
+** Pre Fork **
+- Secara default saat aplikasi Fiber berjalan, dia akan berjalan secara standalone dalam satu proses
+- Kadang-kadang ketika kita berjalan dalam sebuah server yang jumlah CPU nya banyak mungkin ada baiknya kita menjalankan beberapa proses agar semua CPU terpakai dengan optimal
+- Namun yang menjadi masalah jika kita jalankan beberapa aplikasi Fiber secara bersamaan, maka kita harus menggunakan port yang berbeda-beda
+
+** Pre Fork **
+- Fiber memiliki konfigurasi bernama PreFork, yang default nya false dan bisa kita ubah menjadi true
+- PreFork adalah fitur menjalankan beberapa proses Fiber namun menggunkaan port yang sama, Fitur ini memanfaatkan fitur di sistem operasi bernama SO_REUSEPORT
+- Teknik ini juga bisa digunakan di NGINX

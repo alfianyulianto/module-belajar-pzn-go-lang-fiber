@@ -1,0 +1,12 @@
+** Body Parser **
+- Melakukan konversi request body dari []byte menjadi struct sangat menyulitkan jika harus dilakukan secar manual terus menerus
+- Untungnya Fiber bisa melakukan parsing otomatis sesuai tipe data yang dikirim dan otomatis dikonveris ke Struct
+- Ada beberapa Content-Type yang didukung oleh Fiber, caranya dengan menambahkan tag pada Struct nya
+
+** Body Parser Content Type **
+
+- application/x-www-form-urlencode => Struct tag "form"
+- multipart/form-data => Struct tag "form"
+- application/json => Struct tag "json"
+- application/xml => Struct tag "xml"
+- text/xml => Struct tag "xml"

@@ -1,0 +1,12 @@
+** Template **
+- Fiber secara default tidak memiliki template engine seperti Web Framework kabanyakan
+- Namun Fiber mendukung banyak integrasi dengan template engin yang sudah populer
+- https://docs.gofiber.io/guide/templates
+
+** Mustache **
+- Untuk menggunakan template engine, kita harus menginstall dulu dependency nya lalu meregistrasikan View ke Fiber nya
+- Misal kita akan mencoba Mustache Template Engine
+- Kita bisa menginstall dependecny nya terlebih dahulu
+- github.com/gofiber/template/mustache/v2
+- https://github.com/gofiber/template?tab=readme-ov-file#Installation
+- https://github.com/gofiber/template/blob/master/mustache/README.md

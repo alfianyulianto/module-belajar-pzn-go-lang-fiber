@@ -1,0 +1,5 @@
+** HTTP Request **
+- Representasi HTTP Request di Fiber adalag Ctx
+- Untuk mengembil HTTP Request, kita bisa menggunakan banyak sekali method yang terdapat di Ctx
+- https://pkg.go.dev/github.com/gofiber/fiber/v2#Ctx
+- https://docs.gofiber.io/api/ctx

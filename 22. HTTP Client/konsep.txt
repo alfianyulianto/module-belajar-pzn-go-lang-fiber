@@ -1,0 +1,15 @@
+** HTTP Client **
+- Saat kita membuat aplikasi kadang kita juga sering menggunakan HTTP Client untuk mengambil data atau mengirim data ke API/RESTful lainnya
+- Fiber menyediakan fitur untuk HTTP Client sehingga kita bisa menggunakan Fiber sebagai HTTP Client
+- Kita bisa menggunakan fiber.Client
+
+** Membuat Client **
+- Fiber menyediakan Client Pool, agar ketika kita menggunakan Client dan selesai menggunakannya kita bisa menggunakan ulang Client
+- Pool artinya di manage oleh Fiber, jadi kita cukup ambil ketika membutuhkan menggunakan fiber,AcquireClient()
+- Dan ketika selesai, kembalikan ke Pool menggunakan fiber.ReleaseClient(client)
+
+** HTTP Method **
+- Saat kita menggunakan HTTP Client, kita bisa menggunakan method yang sesuai dengan HTTP Method yang mau kita gunakan
+- Misal Get, Post, Delete, Put dan lain-lain
+- Cara penggunaannya sangat mudah, hampir mirip seperti di Ctx di Fiber
+- https://docs.gofiber.io/api/client

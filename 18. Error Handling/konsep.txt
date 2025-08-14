@@ -1,0 +1,4 @@
+** Error Handling **
+- Kita bisa perhatikan pada Fiber Handler return value nya berupa error, yang artinya kita bisa return langsung dara error nya
+- Dan ketika terjadi error secara otomatis akan ditangkap oleh ErrorHandler pada fiber.Config
+- Kita bisa mengubah implementasi dari ErrorHandler nya jika kita mau

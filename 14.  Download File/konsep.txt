@@ -1,0 +1,8 @@
+** Download File **
+- Selain upload file, Fiber juga bisa digunakan untuk mengambil response File atau byte[]
+- Ada beberapa method yang bisa digunakan
+
+** Method Download File **
+- Download(file, namefile) : mengubah response menjadi isi file
+- Send([]byte) : mengubah response menjadi data []byte
+- SendFile(file, compress) : mengubah response menjadi isi file

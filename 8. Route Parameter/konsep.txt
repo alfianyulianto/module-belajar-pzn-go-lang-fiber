@@ -1,0 +1,4 @@
+** Route Parameter **
+- Fiber mendukung Route Parameter jadi kita bisa menambahkan parameter di path URL
+- Ini sangat cocok ketika kita membuat RESTful API, yang butuh data dikirim via path URL
+- Saat membuat Route Paramete, kita perlu memberi nama, dan di Ctx, kita bisa mengambil seluruh data menggunakan method "AllParams()" atau menggunakan method "Params(name)"

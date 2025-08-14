@@ -1,0 +1,9 @@
+** Membuat Project **
+- Buat folder belajar-golang-fiber
+- go mod init nama_module
+- Tambahkan dependecny testify
+- go get github.com/stretchr/testify
+
+** Dependency Fiber **
+- Tambahkan dependency Fiber
+- go get github.com/gofiber/fiber/v2

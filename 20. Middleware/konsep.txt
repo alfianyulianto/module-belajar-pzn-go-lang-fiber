@@ -1,0 +1,14 @@
+** Middleware **
+- Fiber juga mendukung Middleware
+- Dengan Middleware kita bisa membuat Handler yang bisa melakukan sbelum dan setelah request itu dikerjakan oleh Handler yang memproses request nya
+- Fiber sendiri menyediakan banyak sekali Middleware yang umum digunakan
+- Di materi ini kita tidak akan membaca Middleware yang ada di Fiber, melainkan kita akan membaca cara membaut Middleware
+
+** Membuat Middleware **
+- Membuat Middleware itu sederhana, cukup dengan membuat Handler seperti pada Routing
+- Namun dalam Handler, jika kita ingin meneruskan Request ke Handler selanjutnya kita perlu memanggil Next() pada Ctx
+- Dan untuk menggunakan Middleware kita bisa menggunakan Use() pada fiber.App
+
+** Prefix **
+- Middleware juga bisa ditempatkan pada prefix tertentu, misal kita ingin menggunakan middleware pada route dengan prefix api
+- Maka saat mengguankan Use(), kita bisa tambahkan /api di parameter pertama

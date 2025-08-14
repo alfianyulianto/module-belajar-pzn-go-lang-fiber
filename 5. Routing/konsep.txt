@@ -1,0 +1,6 @@
+** Routing **
+- Saat kita menggunakan Fiber Framework, pertama kali yang kita pertanyakan adalah, bagaimana membuat endpoitnya?
+- Di Fiber untuk membuat Routing sudah disediakan semua Method di fiber.App yang sesuai denga HTTP Method
+- Parameternya membutuhkan 2 yaitu path nya dan juga fiber.Hendler
+- https://docs.gofiber.io/guide/routing
+- https://docs.gofiber.io/api/app#test

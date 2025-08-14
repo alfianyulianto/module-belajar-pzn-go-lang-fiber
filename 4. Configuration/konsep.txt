@@ -1,0 +1,3 @@
+** Configuration **
+- Saat kita membaut fiber.App menggunakan fiber.New() terdapat parameter fiber.Config yang bisa kita gunakan
+- Ada banya sekali kinfigurasi yang bisa kita ubah, contohnya yang bisa kita gunakan adalah mengubah konfigurasi timeout

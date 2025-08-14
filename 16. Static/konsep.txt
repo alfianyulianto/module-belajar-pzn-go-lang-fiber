@@ -1,0 +1,3 @@
+** Static **
+- Saat kita membuat static file seperti HTML, CSS, JavaScript, maka akan menyulitkan jika harus membuat routing untuk tiap file
+- Untungnya Fiber memiliki fitur untuk menyediakan file static menggunakan method Static()

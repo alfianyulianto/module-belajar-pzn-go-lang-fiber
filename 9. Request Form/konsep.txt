@@ -1,0 +1,2 @@
+** Reques Form **
+- Ketika kita mengirimkan data menggunakan HTTP From, kita bisa menggunakan methid FormValue(name) pada Ctx untuk mendapatkan data yang dikirim nya

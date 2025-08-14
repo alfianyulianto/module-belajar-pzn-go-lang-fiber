@@ -1,0 +1,5 @@
+** Ctx **
+- Saat kita membuat Handler di fiber kita hanya cukup menggunakan parameter fiber.Ctx
+- Ctx ini merupakan representasi dari Request dan Response di Fiber
+- Oleh karena itu kita bisa mendapatkan informasi HTTP Request dan juga bisa membaut HTTP Response menggunakan fiber.Ctx
+- https://docs.gofiber.io/api/ctx

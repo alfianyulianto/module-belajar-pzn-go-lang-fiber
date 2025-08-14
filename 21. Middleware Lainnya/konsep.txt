@@ -1,0 +1,3 @@
+** Middleware Lainnya **
+- Fiber sudah menyediakan banyak sekali Middleware yang bisa digunakan secara langsung seperti RequestId, BasicAuth, FileSystem, ETag, dan masih banyak lagi
+- https://docs.gofiber.io/category/-middleware

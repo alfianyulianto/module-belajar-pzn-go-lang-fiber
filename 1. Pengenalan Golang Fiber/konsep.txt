@@ -1,0 +1,12 @@
+** Web Fremawork **
+- Saat kita belajar kelas Golang Wen, kita sudah belajar bagaiman membuat aplikasi web menggunakan Golang
+- Dengan tambahan HTTP router, sebenarnya sudah cukup membuat web menggunakan Golang
+- Namun terkadang masih banyak beberapa hal yang harus dilakukan secara manual menggunakan bawaah dari Golang HTTP (seperti membuat middleware, mengkonversi ke json dan lain-lain), sehingga kita membuthkan Web Framework untuk mempermudah saat membuat aplikasi web menggunakan Golang
+- Terutama Golang sangat populer untuk membuat RESTful API
+
+** Fiber **
+- Sebenarnya ada banyak Web Framework yang bisa kita gunakan untuk mempermudah kita membuat aplikasi Web menggunakan Golang
+- Pada kelas ini kita akan menggunakan salah satu Web Framework yang populer di Golang, yaitu Fiber
+- Fiber adalah Web Frameworok untuk Golang yang terinspirasi dari ExpressJS, oleh karena itu cara penggunakan yang mudah dan sederhana
+- Hal ini mempermudah kita dalam membuat aplikasi Web/RESTful API menggunakan Golang
+- https://gofiber.io/

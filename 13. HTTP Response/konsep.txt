@@ -1,0 +1,4 @@
+** HTTP Response **
+- Selain digunakan sebagai representasi HTTP Request, Ctx digunakan sebagai representasi HTTP Response
+- Sebelumnya kita sudah menggunakan SendString() untuk mengembalikan ResponseBody dalam bentuk string
+- Ada banyak method yang tersedia yang bisa kita gunakannuntuk mengubah HTTP Response

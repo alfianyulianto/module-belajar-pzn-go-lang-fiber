@@ -1,0 +1,5 @@
+** Fiber App **
+- Saat kita menggunakan Fiber, hal pertama yang harus kita lakukan adalah membuat fiber.App
+- Untuk membuatnya kita bisa menggunakan fiber.New(fiber.Config) yang menghasilkan *fiber.App
+- fiber.App adalah representasi dari aplikasi Web Fiber
+- Setelah membaut fiber.App untuk menjalankan aplikasi web nya kita bisa menggunakan method Lister(address)

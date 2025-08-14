@@ -1,0 +1,8 @@
+** Multipart Form **
+- Untuk mengambil data File yang terdapat di Multipart Form kita bisa menggunakan method Form di Ctx namun method ini bisa menghasilkan error
+- Selain itu Ctx juga memiliki method SaveFile uang bisa digunakan untuk menyimpan file
+
+** Persiapan **
+- Buatlah sebuah folder source dan target
+- Buat file contoh.txt di folder source
+- Kita akan coba upload file contoh.txt lalu kita akan coba simpan di folder target

@@ -1,0 +1,5 @@
+** Routing Group **
+- Saat kita membuat aplikasi Web dengan banyak endpoint, kadang-kadang kita perlu melakukan goruping beberapa routing
+- Hal ini agar lebih rapi dan mudah dikembangkan ketika membuat banyak routing
+- Kita bisa membuat group menggunakan Group() di fiber.App
+- Dan kita bisa menambahkan Routing ke Group() yang sudah kita buat

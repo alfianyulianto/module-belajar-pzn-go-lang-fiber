@@ -1,0 +1,3 @@
+** Request Body **
+- Saat kita membaut RESTful API kadang kita ingin mengambil informasi request body yang dikirim oleh client misal JSON, XML, atau sejenisnya
+- Kita bisa mengambil request body menggunakan method Body()
